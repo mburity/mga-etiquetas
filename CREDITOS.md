@@ -1,0 +1,50 @@
+# Créditos das fotos
+
+Todas as fotos são do Unsplash (licença Unsplash, uso comercial livre). Arquivo do site e foto original:
+
+- `img/destaque-1.jpg`: https://images.unsplash.com/photo-1780115910604-2a0e746d024c
+- `img/destaque-2.jpg`: https://images.unsplash.com/photo-1643123158477-0c3f990b299d
+- `img/destaque-3.jpg`: https://images.unsplash.com/photo-1633533452206-8ab246b00e30
+- `img/mercado-ali.jpg`: https://images.unsplash.com/photo-1481900369621-54a7facacc6c
+- `img/mercado-auto.jpg`: https://images.unsplash.com/photo-1613214293055-5678e2f6d7de
+- `img/mercado-beb.jpg`: https://images.unsplash.com/photo-1567291612096-635b1896679a
+- `img/mercado-bel.jpg`: https://images.unsplash.com/photo-1741896136288-b04426b65558
+- `img/mercado-camp.jpg`: https://images.unsplash.com/photo-1731592455918-873ca773cec4
+- `img/mercado-casa.jpg`: https://images.unsplash.com/photo-1624377324630-f3f2752ff642
+- `img/mercado-evt.jpg`: https://images.unsplash.com/photo-1783120947325-56ae2d32b98e
+- `img/mercado-vin.jpg`: https://images.unsplash.com/photo-1783341240296-cec6bebc49a0
+- `img/portfolio-1.jpg`: https://images.unsplash.com/photo-1567291612096-635b1896679a
+- `img/portfolio-10.jpg`: https://images.unsplash.com/photo-1534293230397-c067fc201ab8
+- `img/portfolio-11.jpg`: https://images.unsplash.com/photo-1540905064912-565ffc659eee
+- `img/portfolio-12.jpg`: https://images.unsplash.com/photo-1596514139339-c913602509fb
+- `img/portfolio-13.jpg`: https://images.unsplash.com/photo-1766933181278-16bf0bb27e13
+- `img/portfolio-14.jpg`: https://images.unsplash.com/photo-1590227763209-821c686b932f
+- `img/portfolio-15.jpg`: https://images.unsplash.com/photo-1624377225030-f0bb343eaa4d
+- `img/portfolio-16.jpg`: https://images.unsplash.com/photo-1642429948123-bb852afcb0f1
+- `img/portfolio-17.jpg`: https://images.unsplash.com/photo-1633793566102-ee7793834059
+- `img/portfolio-18.jpg`: https://images.unsplash.com/photo-1643123158489-634259c983b3
+- `img/portfolio-19.jpg`: https://images.unsplash.com/photo-1792862037654-50590116091c
+- `img/portfolio-2.jpg`: https://images.unsplash.com/photo-1760537436392-5fe6e02fc6de
+- `img/portfolio-20.jpg`: https://images.unsplash.com/photo-1772107552974-a8439a369bbf
+- `img/portfolio-3.jpg`: https://images.unsplash.com/photo-1631438420064-8f1b2b52b2e6
+- `img/portfolio-4.jpg`: https://images.unsplash.com/photo-1631394058703-ccddee661403
+- `img/portfolio-5.jpg`: https://images.unsplash.com/photo-1668090728011-dc9ffc555825
+- `img/portfolio-6.jpg`: https://images.unsplash.com/photo-1704895234370-613ef6cdd811
+- `img/portfolio-7.jpg`: https://images.unsplash.com/photo-1781559877355-48eaba6a19a0
+- `img/portfolio-8.jpg`: https://images.unsplash.com/photo-1790906519547-f605d472ebd1
+- `img/portfolio-9.jpg`: https://images.unsplash.com/photo-1633533452206-8ab246b00e30
+- `img/slide-1.jpg`: https://images.unsplash.com/photo-1662001234358-45b7493d2bc0
+- `img/slide-2.jpg`: https://images.unsplash.com/photo-1758788390320-16e1f280cf49
+- `img/slide-3.jpg`: https://images.unsplash.com/photo-1787586044775-137de0e3aa93
+- `img/slide-4.jpg`: https://images.unsplash.com/photo-1583341592469-c4b5ae4c1d6e
+- `img/sobre-1.jpg`: https://images.unsplash.com/photo-1796660408250-969a2d474d08
+- `img/sobre-2.jpg`: https://images.unsplash.com/photo-1581079289196-67865ea83118
+- `img/sobre-3.jpg`: https://images.unsplash.com/photo-1773525912464-d2640e7aff9c
+- `img/sobre-4.jpg`: https://images.unsplash.com/photo-1684181417740-bd38fd1df5ea
+- `img/sobre-5.jpg`: https://images.unsplash.com/photo-1605718317361-f9326fd262ca
+- `img/solucao-1.jpg`: https://images.unsplash.com/photo-1569725730478-a2f4a1809bb4
+- `img/solucao-2.jpg`: https://images.unsplash.com/photo-1761095596758-c75cfeb0992d
+- `img/solucao-3.jpg`: https://images.unsplash.com/photo-1763667926453-6a992d38ac43
+- `img/solucao-4.jpg`: https://images.unsplash.com/photo-1667823649664-7636a8517d84
+- `img/solucao-5.jpg`: https://images.unsplash.com/photo-1763747958224-7726941b0b15
+- `img/solucao-6.jpg`: https://images.unsplash.com/photo-1621252756235-7f37e5e5125e
