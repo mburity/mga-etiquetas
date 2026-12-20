@@ -71,11 +71,22 @@ nav{display:flex;gap:28px;font-weight:500;font-size:15px}
 nav a{text-decoration:none;padding-block:12px;background:linear-gradient(var(--blue),var(--blue)) 0 calc(100% - 6px)/0 2px no-repeat;transition:background-size .3s}
 nav a:hover,nav a[aria-current]{background-size:100% 2px}
 #menu{display:none;background:none;border:0;color:var(--ink);width:44px;height:44px;cursor:pointer}
+.m-only,.sticky-cta,#menu .i-close{display:none}
+#menu[aria-expanded=true] .i-open{display:none}
+#menu[aria-expanded=true] .i-close{display:inline}
 @media(max-width:860px){
-  nav{display:none;position:absolute;top:72px;left:0;right:0;flex-direction:column;gap:0;background:var(--bg);border-bottom:1px solid var(--line);padding:8px max(5vw,16px) 16px}
-  nav.open{display:flex}
-  #menu{display:block}
+  header{backdrop-filter:none;-webkit-backdrop-filter:none;background:var(--bg)}
+  header .wrap{min-height:60px}
+  .logo svg{height:36px}
+  nav{display:flex;position:fixed;top:61px;left:0;right:0;bottom:0;flex-direction:column;gap:0;background:var(--bg);padding:12px max(5vw,20px) calc(24px + env(safe-area-inset-bottom,0px));overflow-y:auto;opacity:0;visibility:hidden;transform:translateY(-12px);transition:opacity .25s,transform .25s,visibility 0s .25s}
+  nav.open{opacity:1;visibility:visible;transform:none;transition:opacity .25s,transform .25s}
+  nav>a{font:500 30px Outfit,sans-serif;padding:14px 0;border-bottom:1px solid var(--line);background:none}
+  .m-only{display:grid}
+  .m-menu-foot{gap:10px;margin-top:auto;padding-top:28px;color:var(--soft);font-size:15px}
+  header nav .m-menu-foot .btn{display:flex;justify-content:center;min-height:54px;font-size:16px;margin-bottom:8px}
+  #menu{display:block;margin-right:-8px}
   header .btn{display:none}
+  body.menu-open{overflow:hidden}
 }
 
 /* slider */
@@ -232,6 +243,65 @@ footer .logo svg{height:60px;margin-bottom:20px}
 footer .s12{--s:clamp(160px,18vw,260px);--c:#1a2a7a;--o:1;right:-4vw;bottom:-7vw;z-index:0;--fx:120px;--fy:-60px;--fr:180deg;--dt:14s}
 @media(max-width:860px){.f-top{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.f-brand{grid-column:1/-1}}
 
+/* celular */
+@media(max-width:700px){
+  .band{padding-block:56px}
+  h2{font-size:32px}
+  .lead{font-size:18px}
+  .hero{padding:0}
+  .slides{height:calc(100svh - 60px);min-height:560px;max-height:760px}
+  .slide{padding:16px 16px 136px}
+  .panel{max-width:none;width:100%;padding:24px 22px 26px;border-radius:0 56px 0 0}
+  .panel h1,.panel h2{font-size:32px;margin-bottom:14px}
+  .panel p{font-size:16px;margin-bottom:20px}
+  .panel .btn{width:100%;justify-content:center;min-height:52px}
+  .dots{bottom:72px;left:12px}
+  .marquee{left:0;right:0;padding-block:13px}
+  .marquee div{font-size:19px;gap:32px}.marquee span{gap:32px}
+  .shape{scale:.6}
+  .about .wrap{gap:24px}
+  .photos{gap:8px;margin-top:8px}
+  .steps{grid-template-columns:minmax(0,1fr);gap:0;margin-top:32px}
+  .steps div{display:grid;grid-template-columns:28px minmax(0,1fr);column-gap:16px;padding:18px 18px 18px 16px}
+  .steps div:last-child{grid-column:auto;border-radius:0 0 0 32px}
+  .steps div::before{grid-row:span 2;margin:2px 0 0}
+  .steps b{font-size:19px;margin-bottom:2px}
+  .tabs{gap:8px;margin:24px 0 28px}
+  .tabs .long{display:none}
+  .markets .s5,.markets .s6{display:none}
+  .tabs button{flex:1;min-height:48px;padding:0 12px;font-size:15px;border-radius:0 20px 0 0}
+  .swipe:not([hidden]){display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;margin-inline:-16px;padding:0 16px 6px;scrollbar-width:none;scroll-padding-inline:16px}
+  .swipe::-webkit-scrollbar{display:none}
+  .swipe>*{flex:0 0 76%;scroll-snap-align:start}
+  .js .swipe .rv{opacity:1;transform:none}
+  .hint{display:flex!important;align-items:center;gap:8px;font-size:14px;color:var(--soft);margin:-12px 0 16px}
+  .hint::after{content:"→";animation:nudge 1.6s ease-in-out 3}
+  .teaser .wrap{gap:28px}
+  .strip{gap:8px}
+  .contact dl{margin-top:24px}
+  form{padding:22px 18px;border-radius:0 40px 0 0}
+  form .btn{width:100%;justify-content:center;min-height:52px}
+  .pf-head .wrap{gap:12px}
+  .filters{gap:16px;margin-bottom:24px}
+  .filters legend{margin-bottom:8px}
+  .chips{flex-wrap:nowrap;overflow-x:auto;margin-inline:-16px;padding:0 16px 4px;scrollbar-width:none}
+  .chips::-webkit-scrollbar{display:none}
+  .chips button{flex:none;min-height:42px;padding:0 14px;font-size:14px}
+  .works{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 12px}
+  .work .media{border-radius:0 32px 0 0}
+  .work h3{font-size:16px;margin-top:10px}
+  .work p{font-size:12.5px;gap:4px}
+  .work p span{padding:1px 7px}
+  .sticky-cta{display:flex;position:fixed;z-index:15;left:16px;right:16px;bottom:calc(12px + env(safe-area-inset-bottom,0px));justify-content:center;min-height:54px;font-size:16px;box-shadow:0 10px 30px -10px rgba(13,22,64,.55);transform:translateY(140%);transition:transform .35s cubic-bezier(.2,.7,.2,1),background-color .25s}
+  .sticky-cta.show{transform:none}
+  footer{padding-bottom:96px}
+  .f-top{gap:28px 20px}
+  .f-brand .btn{display:none}
+  .f-bottom{flex-direction:column;align-items:flex-start;gap:6px}
+}
+@keyframes nudge{50%{transform:translateX(6px)}}
+.hint{display:none}
+
 /* revelar ao rolar */
 .js .rv{opacity:0;transform:translateY(36px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s)}
 .js .rv.in{opacity:1;transform:none}
@@ -270,10 +340,14 @@ footer .s12{--s:clamp(160px,18vw,260px);--c:#1a2a7a;--o:1;right:-4vw;bottom:-7vw
       <a href="#solucoes">Soluções</a>
       <a href="#portfolio">Portfólio</a>
       <a href="#contato">Contato</a>
+      <div class="m-only m-menu-foot">
+        <a class="btn blue" href="#contato">Pedir orçamento</a>
+        <span>Telefone: a definir</span><span>E-mail: a definir</span>
+      </div>
     </nav>
     <a class="btn blue" href="#contato">Pedir orçamento</a>
     <button id="menu" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav">
-      <svg viewBox="0 0 24 24" width="26" height="26"><path d="M3 7h18M3 12h18M3 17h18" stroke="currentColor" stroke-width="2"/></svg>
+      <svg viewBox="0 0 24 24" width="26" height="26"><path class="i-open" d="M3 7h18M3 12h18M3 17h18" stroke="currentColor" stroke-width="2"/><path class="i-close" d="M5 5l14 14M19 5L5 19" stroke="currentColor" stroke-width="2"/></svg>
     </button>
   </div>
 </header>
@@ -315,11 +389,12 @@ footer .s12{--s:clamp(160px,18vw,260px);--c:#1a2a7a;--o:1;right:-4vw;bottom:-7vw
     <div class="wrap">
       <h2 class="rv">Onde nossas etiquetas estão</h2>
       <div class="tabs rv" role="tablist">
-        <button role="tab" id="t-m" aria-selected="true" aria-controls="p-m">Mercados onde atuamos</button>
-        <button role="tab" id="t-s" aria-selected="false" aria-controls="p-s">Soluções de etiquetas</button>
+        <button role="tab" id="t-m" aria-selected="true" aria-controls="p-m">Mercados<span class="long"> onde atuamos</span></button>
+        <button role="tab" id="t-s" aria-selected="false" aria-controls="p-s">Soluções<span class="long"> de etiquetas</span></button>
       </div>
-      <div id="p-m" role="tabpanel" aria-labelledby="t-m" class="grid"></div>
-      <div id="p-s" role="tabpanel" aria-labelledby="t-s" class="sol" hidden></div>
+      <p class="hint">Deslize para ver mais</p>
+      <div id="p-m" role="tabpanel" aria-labelledby="t-m" class="grid swipe"></div>
+      <div id="p-s" role="tabpanel" aria-labelledby="t-s" class="sol swipe" hidden></div>
     </div>
     <i class="shape sq r-br s5"></i>
     <i class="shape sq r-tr s6"></i>
@@ -399,6 +474,8 @@ footer .s12{--s:clamp(160px,18vw,260px);--c:#1a2a7a;--o:1;right:-4vw;bottom:-7vw
   </div>
 </section>
 </main>
+
+<a class="btn blue sticky-cta" id="sticky" href="#contato">Pedir orçamento</a>
 
 <footer class="band">
   <i class="shape sq r-tr s12"></i>
@@ -580,8 +657,22 @@ const opt = (list, first) => `<option value="">${first}</option>` + list.join(''
 $('f-mercado').innerHTML = opt(markets.map(m => `<option>${m.t}</option>`).concat('<option>Outro</option>'), 'Escolha um mercado');
 $('f-tamanho').innerHTML = opt(sizes.map(s => `<option>${s.t} (${s.d})</option>`), 'Escolha um tamanho');
 
-menu.addEventListener('click', () => { const o = nav.classList.toggle('open'); menu.setAttribute('aria-expanded', o); });
-nav.addEventListener('click', e => { if (e.target.tagName === 'A') { nav.classList.remove('open'); menu.setAttribute('aria-expanded', false); } });
+const setMenu = o => { nav.classList.toggle('open', o); menu.setAttribute('aria-expanded', o); menu.setAttribute('aria-label', o ? 'Fechar menu' : 'Abrir menu'); document.body.classList.toggle('menu-open', o); };
+menu.addEventListener('click', () => setMenu(!nav.classList.contains('open')));
+nav.addEventListener('click', e => { if (e.target.closest('a')) setMenu(false); });
+addEventListener('keydown', e => { if (e.key === 'Escape' && nav.classList.contains('open')) { setMenu(false); menu.focus(); } });
+
+// botão fixo de orçamento no celular: aparece depois do slider e some perto do formulário
+const sticky = $('sticky'), contact = $('contato');
+let nearContact = false;
+const updSticky = () => {
+  const pastHero = location.hash.slice(1) === 'portfolio' ? scrollY > 200 : $('inicio').getBoundingClientRect().bottom < 0;
+  sticky.classList.toggle('show', pastHero && !nearContact && !nav.classList.contains('open'));
+};
+if ('IntersectionObserver' in window) new IntersectionObserver(es => { nearContact = es[0].isIntersecting; updSticky(); }).observe(contact);
+addEventListener('scroll', updSticky, {passive: true});
+addEventListener('hashchange', updSticky);
+updSticky();
 
 $('form').addEventListener('submit', e => {
   e.preventDefault();
