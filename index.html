@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MGA etiquetas</title>
+<meta name="claude:search" content="Site institucional da MGA, fabricante de etiquetas adesivas, com página inicial e portfólio. Abre com um slider de fotos em tela cheia e formas geométricas azuis que cruzam as seções. Mostra mercados como bebidas, alimentos, eventos e campanhas, soluções de etiquetas e contato; o portfólio filtra trabalhos por mercado e por tamanho, de micro a extra grande. Visual colorido em azul cobalto, azul-céu e amarelo, com animações.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%232440d8'/%3E%3Cpath d='M22,78 V48 A28,28 0 0 1 78,48 V78 M28,60 H72' fill='none' stroke='%23fff' stroke-width='13'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+  --bg:light-dark(#ffffff,#0e1014);
+  --ink:light-dark(#121212,#f1efea);
+  --soft:light-dark(#4d5361,#aab0bd);
+  --sky:light-dark(#e6f0fd,#141d33);
+  --line:light-dark(#d5dff0,#263048);
+  --blue:#2440d8;
+  --deep:#1a2ea8;
+  --azure:#5aa9e6;
+  --sun:#ffc93c;
+  --coral:#ff6f4f;
+  --blue-ink:light-dark(#2440d8,#8ea0ff);
+}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Manrope,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Outfit,Montserrat,"Helvetica Neue",Arial,sans-serif;font-weight:500;line-height:1.05;margin:0;letter-spacing:-.01em}
+h1{font-size:clamp(38px,5.4vw,72px)}
+h2{font-size:clamp(32px,4vw,52px)}
+h3{font-size:20px;font-weight:500}
+p{margin:0}
+a{color:inherit}
+img,svg{max-width:100%;display:block}
+[hidden]{display:none!important}
+.wrap{max-width:1240px;margin:0 auto}
+.band{position:relative;padding-block:clamp(64px,9vw,128px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.lead{font-size:clamp(18px,1.6vw,21px);line-height:1.5;max-width:36ch}
+.muted{color:var(--soft)}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 24px;border-radius:0 24px 0 0;background:var(--ink);color:var(--bg);text-decoration:none;font-weight:700;font-size:15px;border:0;cursor:pointer;font-family:inherit;transition:transform .25s ease,box-shadow .25s ease}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px -10px rgba(36,64,216,.6)}
+.btn.blue{background:var(--blue);color:#fff}
+.btn.white{background:#fff;color:#121212}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+
+/* fotos */
+.media{overflow:hidden;background:var(--azure);position:relative}
+.media img{width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.media.ph{display:grid;place-content:center;color:#fff;font-size:14px;padding:16px;text-align:center}
+
+/* formas geométricas */
+.shape{position:absolute;pointer-events:none;z-index:3}
+.sq{width:var(--s,120px);height:var(--s,120px);background:var(--c,var(--blue));opacity:var(--o,.9)}
+.r-br{border-radius:0 0 var(--s,120px) 0}
+.r-bl{border-radius:0 0 0 var(--s,120px)}
+.r-tr{border-radius:0 var(--s,120px) 0 0}
+.r-tl{border-radius:var(--s,120px) 0 0 0}
+.ring{width:var(--s,160px);height:var(--s,160px);border:2px solid var(--c,var(--line));border-radius:0 var(--s,160px) 0 0}
+
+/* topo */
+header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:72px;padding-inline:max(5vw,16px)}
+.logo{display:flex;color:var(--ink)}
+.logo svg{height:44px;width:auto}
+nav{display:flex;gap:28px;font-weight:500;font-size:15px}
+nav a{text-decoration:none;padding-block:12px;background:linear-gradient(var(--blue),var(--blue)) 0 calc(100% - 6px)/0 2px no-repeat;transition:background-size .3s}
+nav a:hover,nav a[aria-current]{background-size:100% 2px}
+#menu{display:none;background:none;border:0;color:var(--ink);width:44px;height:44px;cursor:pointer}
+@media(max-width:860px){
+  nav{display:none;position:absolute;top:72px;left:0;right:0;flex-direction:column;gap:0;background:var(--bg);border-bottom:1px solid var(--line);padding:8px max(5vw,16px) 16px}
+  nav.open{display:flex}
+  #menu{display:block}
+  header .btn{display:none}
+}
+
+/* slider */
+.hero{position:relative;padding:clamp(12px,1.6vw,20px) clamp(12px,1.6vw,20px) 0}
+.slides{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;height:min(86vh,760px);min-height:560px;background:var(--deep)}
+.slides::-webkit-scrollbar{display:none}
+.slide{flex:0 0 100%;scroll-snap-align:start;position:relative;overflow:hidden;display:flex;align-items:center;padding:clamp(20px,4vw,56px)}
+.slide>.media{position:absolute;inset:0}
+.slide.on>.media img{animation:kb 9s ease-out both}
+@keyframes kb{from{transform:scale(1.12)}to{transform:scale(1)}}
+.panel{position:relative;z-index:2;max-width:620px;background:rgba(18,30,92,.62);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);color:#fff;padding:clamp(28px,4vw,56px);border-radius:0 clamp(60px,8vw,120px) 0 0}
+.panel h1,.panel h2{font-size:clamp(34px,4.6vw,64px);margin-bottom:24px;font-weight:600}
+.panel p{font-size:clamp(16px,1.4vw,19px);max-width:44ch;margin-bottom:32px;opacity:.95}
+.slide.on .panel>*{animation:up .8s cubic-bezier(.2,.7,.2,1) both}
+.slide.on .panel>*:nth-child(2){animation-delay:.12s}
+.slide.on .panel>*:nth-child(3){animation-delay:.24s}
+@keyframes up{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
+.dots{position:absolute;right:clamp(24px,3vw,48px);top:50%;transform:translateY(-50%);display:grid;gap:4px;z-index:4}
+.dots button{width:44px;height:30px;background:none;border:0;cursor:pointer;display:grid;place-items:center}
+.dots button::before{content:"";width:14px;height:14px;border-radius:50%;border:2px solid #fff;transition:background .3s,transform .3s}
+.dots button[aria-current=true]::before{background:#fff;transform:scale(1.15)}
+.arrows{position:absolute;right:clamp(24px,3vw,48px);bottom:clamp(28px,4vw,56px);display:flex;gap:8px;z-index:4}
+.arrows button{width:48px;height:48px;border:0;background:#fff;color:#121212;cursor:pointer;display:grid;place-items:center;border-radius:0 18px 0 0;transition:transform .2s}
+.arrows button:hover{transform:translateY(-2px)}
+.hero .s1{--s:clamp(110px,13vw,200px);--c:var(--azure);left:calc(clamp(20px,4vw,56px) + min(560px,60vw));bottom:-70px;animation:float 7s ease-in-out infinite}
+.hero .s2{--s:clamp(90px,10vw,150px);--c:var(--blue);--o:.85;left:calc(clamp(20px,4vw,56px) + min(620px,60vw) + 40px);bottom:20px;animation:float 9s ease-in-out -3s infinite}
+.hero .s3{--s:clamp(140px,16vw,240px);--c:var(--line);left:6vw;bottom:-150px;z-index:0}
+@keyframes float{50%{transform:translateY(-14px)}}
+@media(max-width:700px){.slides{height:auto;min-height:640px}.slide{align-items:flex-end;padding-bottom:110px}.dots{top:auto;bottom:30px;right:auto;left:24px;transform:none;display:flex}.arrows{display:none}.hero .s1{left:auto;right:20px}.hero .s2{left:auto;right:90px;bottom:-30px}}
+
+/* faixa corrida */
+.marquee{position:relative;z-index:4;overflow:hidden;background:var(--blue);color:#fff;padding-block:18px;margin-top:clamp(70px,8vw,110px)}
+.marquee div{display:flex;gap:48px;width:max-content;animation:run 38s linear infinite;font:500 clamp(20px,2.4vw,30px) Outfit,sans-serif}
+.marquee span{display:flex;align-items:center;gap:48px;white-space:nowrap}
+.marquee span::after{content:"";width:16px;height:16px;background:var(--sun);border-radius:0 8px 0 0}
+@keyframes run{to{transform:translateX(-50%)}}
+
+/* sobre */
+.about .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,96px)}
+.about p+p{margin-top:18px}
+.photos{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr) minmax(0,1fr);gap:clamp(12px,1.6vw,20px);margin-top:clamp(32px,4vw,56px)}
+.photos .media{aspect-ratio:4/3}
+.photos .media:first-child{grid-row:span 2;aspect-ratio:auto;border-radius:0 0 0 80px}
+.photos .media:last-child{border-radius:0 60px 0 0}
+.photos .media:hover img,.card:hover img,.work:hover img,.sol>div:hover img{transform:scale(1.06)}
+.steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:2px;margin-top:clamp(40px,5vw,64px);grid-column:1/-1}
+.steps div{padding:24px 20px 30px;color:#121212;transition:transform .3s}
+.steps div:hover{transform:translateY(-6px)}
+.steps div:nth-child(1){background:#cfe4fa}
+.steps div:nth-child(2){background:var(--azure)}
+.steps div:nth-child(3){background:var(--sun)}
+.steps div:nth-child(4){background:var(--coral)}
+.steps div:nth-child(5){background:var(--blue);color:#fff;border-radius:0 40px 0 0}
+.steps b{display:block;font-family:Outfit,sans-serif;font-weight:500;font-size:20px;margin-bottom:8px}
+.steps span{font-size:15px;opacity:.85}
+.about .s4{--s:90px;--c:var(--sun);right:max(5vw,16px);bottom:-45px}
+@media(max-width:860px){.about .wrap{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.steps div:last-child{grid-column:1/-1}.photos{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.photos .media:first-child{grid-column:1/-1;grid-row:auto;aspect-ratio:16/9}}
+
+/* mercados */
+.markets{background:var(--sky)}
+.tabs{display:flex;gap:12px;flex-wrap:wrap;margin:36px 0 48px}
+.tabs button{min-height:52px;padding:0 28px;border:1.5px solid var(--ink);background:transparent;color:var(--ink);font:500 17px Outfit,sans-serif;cursor:pointer;border-radius:0 26px 0 0;transition:background .25s,color .25s}
+.tabs button[aria-selected=true]{background:var(--blue);border-color:var(--blue);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(16px,2vw,28px)}
+.card{text-decoration:none;color:inherit;display:block}
+.card .media{border-radius:0 clamp(48px,6vw,88px) 0 0;aspect-ratio:300/340;transition:transform .4s cubic-bezier(.2,.7,.2,1),box-shadow .4s}
+.card:hover .media{transform:translateY(-8px);box-shadow:0 24px 40px -24px rgba(26,46,168,.55)}
+.card h3{margin-top:16px}
+.card p{font-size:15px;color:var(--soft);margin-top:6px}
+.card .more{display:inline-flex;gap:6px;margin-top:10px;font-size:14px;font-weight:700;color:var(--blue-ink)}
+.card .more::after{content:"→";transition:transform .25s}
+.card:hover .more::after{transform:translateX(5px)}
+.new h3::after{content:"novo";margin-left:10px;font:700 12px Manrope,sans-serif;color:#121212;background:var(--sun);padding:3px 8px;border-radius:0 8px 0 0;vertical-align:3px}
+@media(max-width:860px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.sol{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2vw,28px)}
+.sol .media{aspect-ratio:3/2;margin-bottom:18px}
+.sol>div:nth-child(3n+1) .media{border-radius:0 48px 0 0}
+.sol p{font-size:15px;color:var(--soft);margin-top:8px}
+@media(max-width:860px){.sol{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+@media(max-width:520px){.sol{grid-template-columns:minmax(0,1fr)}}
+.markets .s5{--s:clamp(100px,12vw,170px);--c:var(--blue);--o:.9;left:max(5vw,16px);bottom:-60px}
+.markets .s6{--s:clamp(70px,8vw,110px);--c:var(--azure);left:calc(max(5vw,16px) + clamp(60px,8vw,110px));bottom:-100px;--o:.9}
+
+/* faixa portfólio */
+.teaser{background:var(--deep);color:#fff;overflow:hidden}
+.teaser .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(32px,6vw,96px);align-items:center;position:relative;z-index:1}
+.teaser .lead{margin:24px 0 32px}
+.strip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.strip .media{aspect-ratio:3/4}
+.strip .media:nth-child(2){margin-top:-56px}
+.strip .media:last-child{border-radius:0 56px 0 0}
+.teaser .s7{--s:clamp(220px,26vw,380px);--c:var(--blue);--o:1;right:-6vw;top:-8vw;z-index:0}
+@media(max-width:860px){.teaser .wrap{grid-template-columns:minmax(0,1fr)}.strip .media:nth-child(2){margin-top:0}}
+
+/* portfólio */
+.pf-head{background:var(--blue);color:#fff}
+.pf-head .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:end}
+.pf-head .s8{--s:clamp(90px,10vw,150px);--c:var(--sun);--o:1;right:max(5vw,16px);bottom:-60px;animation:float 8s ease-in-out infinite}
+.pf-head .s9{--s:clamp(70px,8vw,110px);--c:var(--azure);--o:1;right:calc(max(5vw,16px) + clamp(80px,9vw,130px));bottom:-30px}
+@media(max-width:860px){.pf-head .wrap{grid-template-columns:minmax(0,1fr)}}
+.filters{display:grid;gap:22px;margin-bottom:36px}
+.filters fieldset{border:0;margin:0;padding:0}
+.filters legend{font-weight:700;font-size:14px;padding:0;margin-bottom:10px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button{min-height:44px;padding:0 18px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);font:500 15px Manrope,sans-serif;cursor:pointer;border-radius:0 18px 0 0;display:inline-flex;align-items:center;gap:8px;transition:background .2s,border-color .2s}
+.chips button:hover{border-color:var(--blue)}
+.chips button small{color:var(--soft);font-size:13px}
+.chips button[aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:#fff}
+.chips button[aria-pressed=true] small{color:inherit;opacity:.8}
+.chips button:disabled{opacity:.4;cursor:default}
+.bar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;border-top:1px solid var(--line);padding-top:18px;margin-bottom:28px}
+.bar b{font-family:Outfit,sans-serif;font-weight:500;font-size:20px}
+.bar button{background:none;border:0;color:var(--blue-ink);font:700 15px Manrope,sans-serif;cursor:pointer;min-height:44px}
+.works{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(16px,2vw,28px)}
+.work{animation:pop .5s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(var(--i,0) * 40ms)}
+@keyframes pop{from{opacity:0;transform:translateY(18px) scale(.98)}to{opacity:1;transform:none}}
+.work .media{aspect-ratio:4/5;border-radius:0 56px 0 0}
+.work h3{margin-top:14px}
+.work p{font-size:14px;margin-top:6px;display:flex;flex-wrap:wrap;gap:6px}
+.work p span{background:var(--sky);padding:2px 10px;border-radius:0 8px 0 0}
+.work p span+span{background:var(--sun);color:#121212}
+@media(max-width:960px){.works{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.works{grid-template-columns:minmax(0,1fr)}}
+.empty{padding:48px 0;color:var(--soft)}
+.note{font-size:13px;color:var(--soft);margin-top:28px}
+
+/* contato */
+.contact{background:var(--blue);color:#fff;overflow:hidden}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,96px);position:relative;z-index:1}
+.contact .lead{margin-top:24px}
+.contact dl{margin:40px 0 0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px 24px}
+.contact dt{opacity:.7}
+.contact dd{margin:0}
+.contact .note{color:#fff;opacity:.75}
+.contact .s10{--s:clamp(200px,24vw,340px);--c:var(--deep);--o:1;left:-4vw;bottom:-6vw;z-index:0}
+.contact .s11{--s:clamp(60px,7vw,100px);--c:var(--sun);--o:1;left:calc(clamp(200px,24vw,340px) - 6vw);bottom:clamp(40px,5vw,80px);z-index:0;animation:float 8s ease-in-out infinite}
+form{background:#fff;color:#121212;padding:clamp(24px,3vw,40px);border-radius:0 64px 0 0;display:grid;gap:16px}
+label{display:grid;gap:6px;font-size:14px;font-weight:700}
+input,textarea,select{font:16px Manrope,sans-serif;padding:12px 14px;border:1.5px solid #cdd6e6;border-radius:0;background:#fff;color:#121212;min-height:48px;transition:border-color .2s}
+input:focus,textarea:focus,select:focus{border-color:var(--blue)}
+textarea{min-height:110px;resize:vertical}
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+#ok{font-size:15px;color:#1a2ea8;font-weight:700}
+@media(max-width:860px){.contact .wrap,.row{grid-template-columns:minmax(0,1fr)}}
+
+footer{border-top:1px solid var(--line)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between;align-items:center}
+footer .logo svg{height:56px}
+footer small{color:var(--soft);font-size:14px}
+
+/* revelar ao rolar */
+.js .rv{opacity:0;transform:translateY(36px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s)}
+.js .rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .js .rv{opacity:1;transform:none}
+}
+</style>
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="mga" viewBox="-8 -4 360 162">
+    <g fill="none" stroke="currentColor" stroke-width="18">
+      <path d="M9,100 V40.5 A20.5,20.5 0 0 1 50,40.5 V100 M50,40.5 A20.5,20.5 0 0 1 91,40.5 V100"/>
+      <path transform="translate(122 0)" d="M75.5,29.5 A36,36 0 1 0 86,55"/>
+      <path transform="translate(244 0)" d="M9,100 V60 A41,41 0 0 1 91,60 V100 M18,74 H82"/>
+    </g>
+    <rect x="176" y="46" width="41" height="18" fill="#2440D8"/>
+    <g fill="currentColor">
+      <rect x="0" y="134" width="96" height="1.6"/>
+      <rect x="248" y="134" width="96" height="1.6"/>
+      <text x="172" y="141" text-anchor="middle" font-family="Outfit, Montserrat, sans-serif" font-size="21" font-weight="500" letter-spacing="5">etiquetas</text>
+    </g>
+  </symbol>
+</svg>
+
+<header>
+  <div class="wrap">
+    <a class="logo" href="#inicio" aria-label="MGA etiquetas, início"><svg viewBox="-8 -4 360 162"><use href="#mga"/></svg></a>
+    <nav id="nav">
+      <a href="#sobre">Sobre</a>
+      <a href="#mercados">Mercados</a>
+      <a href="#solucoes">Soluções</a>
+      <a href="#portfolio">Portfólio</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <a class="btn blue" href="#contato">Pedir orçamento</a>
+    <button id="menu" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav">
+      <svg viewBox="0 0 24 24" width="26" height="26"><path d="M3 7h18M3 12h18M3 17h18" stroke="currentColor" stroke-width="2"/></svg>
+    </button>
+  </div>
+</header>
+
+<main>
+<div id="home">
+  <section class="hero" id="inicio" aria-roledescription="carrossel" aria-label="Destaques">
+    <div class="slides" id="slides" tabindex="0"></div>
+    <div class="dots" id="dots" role="group" aria-label="Escolher slide"></div>
+    <div class="arrows">
+      <button id="prev" aria-label="Slide anterior"><svg viewBox="0 0 24 24" width="22" height="22"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2"/></svg></button>
+      <button id="next" aria-label="Próximo slide"><svg viewBox="0 0 24 24" width="22" height="22"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2"/></svg></button>
+    </div>
+    <i class="shape sq r-br s1"></i>
+    <i class="shape sq r-tr s2"></i>
+  </section>
+
+  <div class="marquee" aria-hidden="true"><div id="marquee"></div></div>
+
+  <section class="about band" id="sobre">
+    <div class="wrap">
+      <h2 class="rv">A melhor experiência em etiquetas</h2>
+      <div class="rv" style="--d:.1s">
+        <p class="lead">Nossa missão é produzir etiquetas que valorizem cada produto, acompanhando o cliente em todas as etapas, do conceito à aplicação.</p>
+        <p class="muted">Trabalhamos lado a lado com quem cria a marca: ajudamos a escolher o material, o acabamento e o formato certos para cada embalagem, cada prateleira e cada ocasião. O resultado é uma etiqueta que cola bem, dura o quanto precisa e chama atenção.</p>
+      </div>
+      <div class="photos">
+        <div class="media rv" data-img="img/sobre-1.jpg" data-alt="Fábrica da MGA"></div>
+        <div class="media rv" style="--d:.08s" data-img="img/sobre-2.jpg" data-alt="Prova de cor"></div>
+        <div class="media rv" style="--d:.16s" data-img="img/sobre-3.jpg" data-alt="Corte especial"></div>
+        <div class="media rv" style="--d:.24s" data-img="img/sobre-4.jpg" data-alt="Equipe da MGA"></div>
+        <div class="media rv" style="--d:.32s" data-img="img/sobre-5.jpg" data-alt="Bobinas prontas para entrega"></div>
+      </div>
+      <div class="steps">
+        <div class="rv"><b>Briefing</b><span>Entendemos o produto, a embalagem e o uso.</span></div>
+        <div class="rv" style="--d:.08s"><b>Arte e prova</b><span>Ajuste da arte e prova de cor antes de imprimir.</span></div>
+        <div class="rv" style="--d:.16s"><b>Material</b><span>Papel, vinil, BOPP ou metalizado, conforme a aplicação.</span></div>
+        <div class="rv" style="--d:.24s"><b>Impressão</b><span>Cores fiéis, corte especial e acabamentos.</span></div>
+        <div class="rv" style="--d:.32s"><b>Entrega</b><span>Em bobina ou em folha, pronta para aplicar.</span></div>
+      </div>
+    </div>
+    <i class="shape sq r-tl s4"></i>
+  </section>
+
+  <section class="markets band" id="mercados">
+    <div class="wrap">
+      <h2 class="rv">Onde nossas etiquetas estão</h2>
+      <div class="tabs rv" role="tablist">
+        <button role="tab" id="t-m" aria-selected="true" aria-controls="p-m">Mercados onde atuamos</button>
+        <button role="tab" id="t-s" aria-selected="false" aria-controls="p-s">Soluções de etiquetas</button>
+      </div>
+      <div id="p-m" role="tabpanel" aria-labelledby="t-m" class="grid"></div>
+      <div id="p-s" role="tabpanel" aria-labelledby="t-s" class="sol" hidden></div>
+    </div>
+    <i class="shape sq r-br s5"></i>
+    <i class="shape sq r-tr s6"></i>
+  </section>
+
+  <section class="teaser band">
+    <i class="shape sq r-bl s7"></i>
+    <div class="wrap">
+      <div class="rv">
+        <h2>Veja o que já saiu da nossa impressora</h2>
+        <p class="lead">Rótulos, adesivos de campanha, credenciais e muito mais, organizados por mercado e por tamanho.</p>
+        <a class="btn white" href="#portfolio">Abrir portfólio</a>
+      </div>
+      <div class="strip">
+        <div class="media rv" data-img="img/destaque-1.jpg" data-alt="Trabalho em destaque"></div>
+        <div class="media rv" style="--d:.1s" data-img="img/destaque-2.jpg" data-alt="Trabalho em destaque"></div>
+        <div class="media rv" style="--d:.2s" data-img="img/destaque-3.jpg" data-alt="Trabalho em destaque"></div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<div id="portfolio" hidden>
+  <section class="pf-head band">
+    <div class="wrap">
+      <h1>Portfólio</h1>
+      <p class="lead">Filtre os trabalhos pelo mercado e pelo tamanho da etiqueta para achar algo parecido com o que você precisa.</p>
+    </div>
+    <i class="shape sq r-br s8"></i>
+    <i class="shape sq r-tr s9"></i>
+  </section>
+  <section class="band">
+    <div class="wrap">
+      <div class="filters">
+        <fieldset><legend>Mercado</legend><div class="chips" id="fm"></div></fieldset>
+        <fieldset><legend>Tamanho</legend><div class="chips" id="fs"></div></fieldset>
+      </div>
+      <div class="bar"><b id="count" role="status"></b><button id="clear" type="button">Limpar filtros</button></div>
+      <div class="works" id="works"></div>
+      <p class="empty" id="empty" hidden>Nenhum trabalho com esses filtros. Tente outro tamanho ou mercado.</p>
+      <p class="note">Projetos e fotos de exemplo, para trocar pelos trabalhos reais da MGA. Faixas de tamanho pela maior medida da etiqueta.</p>
+    </div>
+  </section>
+</div>
+
+<section class="contact band" id="contato">
+  <i class="shape sq r-tr s10"></i>
+  <i class="shape sq r-br s11"></i>
+  <div class="wrap">
+    <div class="rv">
+      <h2>Vamos fazer a sua etiqueta?</h2>
+      <p class="lead">Conte o que você precisa. Respondemos com sugestões de material, acabamento e um orçamento.</p>
+      <dl>
+        <dt>Telefone</dt><dd>a definir</dd>
+        <dt>E-mail</dt><dd>a definir</dd>
+        <dt>Endereço</dt><dd>a definir</dd>
+      </dl>
+      <p class="note">Telefone, e-mail e endereço ficam para a MGA preencher.</p>
+    </div>
+    <form id="form" class="rv" style="--d:.12s" novalidate>
+      <div class="row">
+        <label>Nome<input id="f-nome" name="nome" autocomplete="name" required></label>
+        <label>Empresa<input id="f-empresa" name="empresa" autocomplete="organization"></label>
+      </div>
+      <div class="row">
+        <label>E-mail<input id="f-email" name="email" type="email" autocomplete="email" required></label>
+        <label>Telefone<input id="f-tel" name="telefone" type="tel" autocomplete="tel"></label>
+      </div>
+      <div class="row">
+        <label>Mercado<select id="f-mercado" name="mercado"></select></label>
+        <label>Tamanho<select id="f-tamanho" name="tamanho"></select></label>
+      </div>
+      <label>O que você precisa<textarea id="f-msg" name="mensagem" placeholder="Ex.: 5.000 etiquetas redondas de 5 cm para potes de geleia"></textarea></label>
+      <div><button class="btn blue" type="submit">Enviar pedido</button></div>
+      <p id="ok" role="status"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="band">
+  <div class="wrap">
+    <a class="logo" href="#inicio"><svg viewBox="-8 -4 360 162" role="img" aria-label="MGA etiquetas"><use href="#mga"/></svg></a>
+    <small>MGA etiquetas adesivas. Todos os direitos reservados.</small>
+  </div>
+</footer>
+
+<script>
+{
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const reduce = matchMedia('(prefers-reduced-motion: reduce)');
+
+// Imagens ficam na pasta img/. Para trocar uma foto, substitua o arquivo mantendo o nome.
+const img = (src, alt, eager) => `<img src="${esc(src)}" alt="${esc(alt)}"${eager ? '' : ' loading="lazy"'}>`;
+const fallback = root => root.querySelectorAll('img').forEach(i => { const ph = () => { const m = i.parentNode; if (m) { m.classList.add('ph'); m.textContent = i.alt; } }; if (i.complete && !i.naturalWidth) ph(); else i.addEventListener('error', ph, {once: true}); });
+document.querySelectorAll('[data-img]').forEach(el => el.innerHTML = img(el.dataset.img, el.dataset.alt));
+
+// slider
+const slides = [
+  {t:'Etiquetas que fazem o produto ser lembrado', d:'A MGA cria e imprime etiquetas adesivas sob medida para marcas, eventos e campanhas. Da arte à bobina pronta para aplicar.', a:['Pedir orçamento','#contato']},
+  {t:'Do conceito à prateleira', d:'Ajudamos a escolher material, acabamento e formato para que cada etiqueta cole bem e dure o quanto precisa.', a:['Conheça a MGA','#sobre']},
+  {t:'Eventos com a sua marca', d:'Credenciais, pulseiras, adesivos e brindes personalizados para congressos, festas e festivais.', a:['Ver mercados','#mercados']},
+  {t:'Campanhas que aparecem', d:'Adesivos de campanha, praguinhas e perfurados para carro, com prazo e tiragem do tamanho da sua campanha.', a:['Ver portfólio','#portfolio']}
+];
+$('slides').innerHTML = slides.map((s, i) => {
+  const H = i ? 'h2' : 'h1';
+  return `<article class="slide${i ? '' : ' on'}" aria-roledescription="slide" aria-label="${i + 1} de ${slides.length}"><div class="media">${img('img/slide-' + (i + 1) + '.jpg', s.t, !i)}</div><div class="panel"><${H}>${s.t}</${H}><p>${s.d}</p><a class="btn white" href="${s.a[1]}">${s.a[0]}</a></div></article>`;
+}).join('');
+$('dots').innerHTML = slides.map((s, i) => `<button aria-label="Slide ${i + 1}" aria-current="${!i}"></button>`).join('');
+const track = $('slides'), sEls = [...track.children], dEls = [...$('dots').children];
+let cur = 0, timer, scrollT;
+const go = i => { cur = (i + sEls.length) % sEls.length; track.scrollTo({left: track.clientWidth * cur, behavior: reduce.matches ? 'auto' : 'smooth'}); };
+const mark = i => { sEls.forEach((s, j) => s.classList.toggle('on', j === i)); dEls.forEach((d, j) => d.setAttribute('aria-current', j === i)); };
+track.addEventListener('scroll', () => { clearTimeout(scrollT); scrollT = setTimeout(() => { cur = Math.round(track.scrollLeft / track.clientWidth); mark(cur); }, 90); });
+addEventListener('resize', () => { track.scrollLeft = track.clientWidth * cur; });
+function restart() { clearInterval(timer); if (!reduce.matches) timer = setInterval(() => go(cur + 1), 6500); }
+dEls.forEach((d, i) => d.addEventListener('click', () => { go(i); restart(); }));
+$('prev').addEventListener('click', () => { go(cur - 1); restart(); });
+$('next').addEventListener('click', () => { go(cur + 1); restart(); });
+track.addEventListener('keydown', e => {
+  if (e.key === 'ArrowRight') { e.preventDefault(); go(cur + 1); restart(); }
+  if (e.key === 'ArrowLeft') { e.preventDefault(); go(cur - 1); restart(); }
+});
+const hero = $('inicio');
+hero.addEventListener('mouseenter', () => clearInterval(timer));
+hero.addEventListener('mouseleave', restart);
+hero.addEventListener('focusin', () => clearInterval(timer));
+restart();
+
+// mercados: em 4 colunas, Eventos fecha a 1ª linha e Campanhas a 2ª
+const markets = [
+  {k:'auto', t:'Automotivo e químicos', d:'Etiquetas resistentes a óleo, solventes e intempéries.'},
+  {k:'beb', t:'Bebidas', d:'Rótulos que aguentam gelo, umidade e geladeira.'},
+  {k:'ali', t:'Alimentos e laticínios', d:'Informação nutricional clara e materiais seguros.'},
+  {k:'evt', t:'Eventos', d:'Credenciais, pulseiras, adesivos e brindes personalizados.', n:1},
+  {k:'casa', t:'Casa e lavanderia', d:'Filmes e adesivos que resistem a água e produtos químicos.'},
+  {k:'bel', t:'Cuidados pessoais e beleza', d:'Acabamentos premium, metalizados e toque macio.'},
+  {k:'vin', t:'Vinhos e destilados', d:'Papéis texturizados, hot stamping e relevo.'},
+  {k:'camp', t:'Campanhas', d:'Adesivos de campanha, praguinhas e perfurados para carro.', n:1}
+];
+const mName = Object.fromEntries(markets.map(m => [m.k, m.t]));
+$('p-m').innerHTML = markets.map((m, i) =>
+  `<a class="card rv${m.n ? ' new' : ''}" style="--d:${(i % 4) * .08}s" href="#portfolio" data-k="${m.k}"><div class="media">${img('img/mercado-' + m.k + '.jpg', m.t)}</div><h3>${m.t}</h3><p>${m.d}</p><span class="more">Ver trabalhos</span></a>`).join('');
+$('marquee').innerHTML = [0, 1].map(() => markets.map(m => `<span>${m.t}</span>`).join('')).join('');
+
+const sols = [
+  ['Etiquetas em bobina', 'Para aplicação manual ou automática, em qualquer formato de tubete.'],
+  ['Papel couché e texturizado', 'Do papel brilhante do dia a dia aos papéis especiais de vinho.'],
+  ['Vinil e BOPP', 'Filmes à prova d\'água para frascos, garrafas e áreas externas.'],
+  ['Hot stamping e verniz', 'Dourado, prata, verniz localizado e relevo para destacar a marca.'],
+  ['Etiquetas variáveis', 'Numeração, código de barras, QR code e lote em cada etiqueta.'],
+  ['Adesivos promocionais', 'Adesivos de campanha, brindes de evento e formatos com corte especial.']
+];
+$('p-s').innerHTML = '<span id="solucoes"></span>' + sols.map(([t, d], i) => `<div><div class="media">${img('img/solucao-' + (i + 1) + '.jpg', t)}</div><h3>${t}</h3><p>${d}</p></div>`).join('');
+
+const tabs = [...document.querySelectorAll('[role=tab]')];
+const show = id => tabs.forEach(b => { const on = b.id === id; b.setAttribute('aria-selected', on); $(b.getAttribute('aria-controls')).hidden = !on; });
+tabs.forEach(b => b.addEventListener('click', () => show(b.id)));
+
+// portfólio
+const sizes = [
+  {k:'micro', t:'Micro', d:'até 3 cm'},
+  {k:'pequena', t:'Pequena', d:'3 a 6 cm'},
+  {k:'media', t:'Média', d:'6 a 10 cm'},
+  {k:'grande', t:'Grande', d:'10 a 15 cm'},
+  {k:'xg', t:'Extra grande', d:'acima de 15 cm'}
+];
+const sName = Object.fromEntries(sizes.map(s => [s.k, s.t]));
+const works = [
+  ['Cerveja artesanal IPA', 'beb', 'media'],
+  ['Água mineral 500 ml', 'beb', 'grande'],
+  ['Selo de lacre para tampa', 'beb', 'micro'],
+  ['Geleia artesanal', 'ali', 'pequena'],
+  ['Lacre de queijo minas', 'ali', 'micro'],
+  ['Caixa de bombons', 'ali', 'grande'],
+  ['Credencial de congresso', 'evt', 'grande'],
+  ['Pulseira de festival', 'evt', 'xg'],
+  ['Adesivos de brinde', 'evt', 'pequena'],
+  ['Adesivo de lapela', 'camp', 'pequena'],
+  ['Perfurado para vidro traseiro', 'camp', 'xg'],
+  ['Praguinha redonda', 'camp', 'micro'],
+  ['Óleo lubrificante 1 L', 'auto', 'grande'],
+  ['Advertência de produto químico', 'auto', 'media'],
+  ['Detergente 500 ml', 'casa', 'grande'],
+  ['Amaciante 2 L', 'casa', 'xg'],
+  ['Sérum facial', 'bel', 'micro'],
+  ['Hidratante corporal', 'bel', 'media'],
+  ['Vinho tinto reserva', 'vin', 'grande'],
+  ['Cachaça envelhecida', 'vin', 'media']
+].map(([t, m, s], i) => ({t, m, s, img: 'img/portfolio-' + (i + 1) + '.jpg'}));
+
+const f = {m: '', s: ''};
+const count = (m, s) => works.filter(w => (!m || w.m === m) && (!s || w.s === s)).length;
+const chip = (key, v, label, sub, n) => `<button type="button" data-f="${key}" data-v="${v}" aria-pressed="${f[key] === v}"${n ? '' : ' disabled'}>${label}${sub ? ` <small>${sub}</small>` : ''}</button>`;
+function render() {
+  $('fm').innerHTML = chip('m', '', 'Todos', '', 1) + markets.map(m => chip('m', m.k, m.t, '', count(m.k, f.s))).join('');
+  $('fs').innerHTML = chip('s', '', 'Todos', '', 1) + sizes.map(s => chip('s', s.k, s.t, s.d, count(f.m, s.k))).join('');
+  const list = works.filter(w => (!f.m || w.m === f.m) && (!f.s || w.s === f.s));
+  $('works').innerHTML = list.map((w, i) => `<article class="work" style="--i:${i}"><div class="media">${img(w.img, w.t)}</div><h3>${w.t}</h3><p><span>${mName[w.m]}</span><span>${sName[w.s]}</span></p></article>`).join('');
+  fallback($('works'));
+  $('count').textContent = list.length === 1 ? '1 trabalho' : list.length + ' trabalhos';
+  $('empty').hidden = list.length > 0;
+  $('clear').hidden = !f.m && !f.s;
+}
+document.querySelector('.filters').addEventListener('click', e => {
+  const b = e.target.closest('button[data-f]'); if (!b || b.disabled) return;
+  f[b.dataset.f] = b.dataset.v; render();
+});
+$('clear').addEventListener('click', () => { f.m = f.s = ''; render(); });
+$('p-m').addEventListener('click', e => { const c = e.target.closest('.card'); if (c) { f.m = c.dataset.k; f.s = ''; render(); } });
+render();
+fallback(document);
+
+// revelar ao rolar
+const io = 'IntersectionObserver' in window ? new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), {rootMargin: '0px 0px -8% 0px'}) : null;
+document.querySelectorAll('.rv').forEach(el => io ? io.observe(el) : el.classList.add('in'));
+
+// rotas: #portfolio mostra o portfólio, o resto é a página inicial
+const nav = $('nav'), menu = $('menu');
+function route() {
+  const h = location.hash.slice(1);
+  const pf = h === 'portfolio';
+  $('home').hidden = pf; $('portfolio').hidden = !pf;
+  nav.querySelectorAll('a').forEach(a => a.toggleAttribute('aria-current', pf && a.hash === '#portfolio'));
+  if (pf) { window.scrollTo(0, 0); return; }
+  if (h === 'solucoes') show('t-s');
+  if (h === 'mercados') show('t-m');
+  const el = h && document.getElementById(h);
+  if (el) requestAnimationFrame(() => el.scrollIntoView());
+}
+addEventListener('hashchange', route);
+route();
+nav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => { if (a.hash === location.hash) route(); }));
+
+const opt = (list, first) => `<option value="">${first}</option>` + list.join('');
+$('f-mercado').innerHTML = opt(markets.map(m => `<option>${m.t}</option>`).concat('<option>Outro</option>'), 'Escolha um mercado');
+$('f-tamanho').innerHTML = opt(sizes.map(s => `<option>${s.t} (${s.d})</option>`), 'Escolha um tamanho');
+
+menu.addEventListener('click', () => { const o = nav.classList.toggle('open'); menu.setAttribute('aria-expanded', o); });
+nav.addEventListener('click', e => { if (e.target.tagName === 'A') { nav.classList.remove('open'); menu.setAttribute('aria-expanded', false); } });
+
+$('form').addEventListener('submit', e => {
+  e.preventDefault();
+  const fm = e.target;
+  if (!fm.nome.value.trim() || !fm.email.value || !fm.email.checkValidity()) { $('ok').textContent = 'Preencha nome e um e-mail válido.'; return; }
+  $('ok').textContent = 'Formulário de demonstração: o envio será ligado ao e-mail da MGA.';
+});
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
